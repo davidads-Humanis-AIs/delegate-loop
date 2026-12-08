@@ -1,0 +1,8 @@
+Build: baseline
+Suite: storage smoke tests
+01 PASS load_manifest
+02 PASS empty_snapshot
+03 PASS restore_index
+04 PASS clean_shutdown
+Diagnostic: none
+--- end of suite ---

@@ -1,0 +1,11 @@
+Build: candidate
+Suite: storage smoke tests
+01 PASS load_manifest
+02 PASS empty_snapshot
+03 FAIL restore_index
+04 SKIP clean_shutdown
+Diagnostic: lines 9–11
+--- end of suite ---
+test: restore_index
+fixture: index-v17
+expected index generation 4; got 3
